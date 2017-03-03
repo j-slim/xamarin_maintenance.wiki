@@ -1,0 +1,7 @@
+Notes about REST
+
+GET
+POST
+PUT
+PATCH
+DELETE
